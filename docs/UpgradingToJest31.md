@@ -69,4 +69,6 @@ const {default: data} = await import('./data.json', {with: {type: 'json'}});
 ## Package API Changes
 
 - `@jest/source-map` no longer exports `getCallsite`. Use `SourceMapSupport#getCallsite`. A mapped position reports a 1-indexed column.
+- `Circus.DescribeBlock` no longer has `tests`. Read `children` and keep the entries whose `type` is `'test'`.
+- `GlobalConfig.workerThreads` is required.
 - `SnapshotState#clear` requires the test identity.
