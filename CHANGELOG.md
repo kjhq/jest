@@ -13,6 +13,8 @@
 
 ### Chore & Maintenance
 
+- `[@jest/reporters, @jest/transform, jest-circus, jest-config, jest-runtime, jest-snapshot]` Update `@bcoe/v8-coverage` to v1, `es-module-lexer` to v3, `glob` to v14, `pure-rand` to v8, `synckit` to v0.12 and `write-file-atomic` to v7
+
 ## 30.5.2
 
 ### Features
