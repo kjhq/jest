@@ -3,6 +3,8 @@
 ### Features
 
 - `[*]` [**BREAKING**] Drop support for Node.js versions 18, 20 and 25. The supported range is `^22.22.2 || ^24.15.0 || >=26.0.0` ([#16628](https://github.com/jestjs/jest/pull/16628))
+- `[@jest/source-map]` [**BREAKING**] `SourceMapSupport#getCallsite` reports a 1-indexed column for a mapped position, so `--testLocationInResults` columns are 1-indexed with `jest-jasmine2` too
+- `[@jest/source-map]` [**BREAKING**] Remove the deprecated `getCallsite` export; use `SourceMapSupport#getCallsite`
 - `[expect-utils]` Support using [`Error.isError`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/isError) to handle cross-realm error objects ([#16608](https://github.com/jestjs/jest/pull/16608))
 - `[jest-runtime]` [**BREAKING**] Importing JSON without `with {type: 'json'}` throws `ERR_IMPORT_ATTRIBUTE_MISSING`, as it does in Node ([#16631](https://github.com/jestjs/jest/pull/16631))
 
