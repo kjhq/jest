@@ -4,6 +4,7 @@
 
 - `[*]` [**BREAKING**] Drop support for Node.js versions 18, 20 and 25. The supported range is `^22.22.2 || ^24.15.0 || >=26.0.0` ([#16628](https://github.com/jestjs/jest/pull/16628))
 - `[expect-utils]` Support using [`Error.isError`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/isError) to handle cross-realm error objects ([#16608](https://github.com/jestjs/jest/pull/16608))
+- `[jest-circus]` [**BREAKING**] Update `pure-rand` to v8, which is only reachable through package `exports`, so a custom `resolver` has to support them ([#16629](https://github.com/jestjs/jest/pull/16629))
 
 ### Fixes
 
@@ -13,7 +14,7 @@
 
 ### Chore & Maintenance
 
-- `[@jest/reporters, @jest/transform, jest-circus, jest-config, jest-runtime, jest-snapshot]` Update `@bcoe/v8-coverage` to v1, `es-module-lexer` to v3, `glob` to v14, `pure-rand` to v8, `synckit` to v0.12 and `write-file-atomic` to v8 ([#16629](https://github.com/jestjs/jest/pull/16629))
+- `[@jest/reporters, @jest/transform, jest-config, jest-runtime, jest-snapshot]` Update `@bcoe/v8-coverage` to v1, `es-module-lexer` to v3, `glob` to v14, `synckit` to v0.12 and `write-file-atomic` to v8 ([#16629](https://github.com/jestjs/jest/pull/16629))
 - `[@jest/reporters, @jest/core, jest, jest-cli]` Accept `node-notifier` v11 and v12 as the optional peer dependency ([#16629](https://github.com/jestjs/jest/pull/16629))
 
 ## 30.5.2
