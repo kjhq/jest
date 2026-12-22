@@ -6,7 +6,7 @@
 - `[@jest/source-map]` [**BREAKING**] `SourceMapSupport#getCallsite` reports a 1-indexed column for a mapped position, so `--testLocationInResults` columns are 1-indexed with `jest-jasmine2` too ([#16632](https://github.com/jestjs/jest/pull/16632))
 - `[@jest/source-map]` [**BREAKING**] Remove the deprecated `getCallsite` export; use `SourceMapSupport#getCallsite` ([#16632](https://github.com/jestjs/jest/pull/16632))
 - `[expect-utils]` Support using [`Error.isError`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/isError) to handle cross-realm error objects ([#16608](https://github.com/jestjs/jest/pull/16608))
-- `[jest-environment-node, jest-util]` [**BREAKING**] `testEnvironmentOptions.globalsCleanup` defaults to `'on'`
+- `[jest-environment-node, jest-util]` [**BREAKING**] `testEnvironmentOptions.globalsCleanup` defaults to `'on'` ([#16633](https://github.com/jestjs/jest/pull/16633))
 - `[jest-runtime]` [**BREAKING**] Importing JSON without `with {type: 'json'}` throws `ERR_IMPORT_ATTRIBUTE_MISSING`, as it does in Node ([#16631](https://github.com/jestjs/jest/pull/16631))
 
 ### Fixes
