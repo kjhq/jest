@@ -13,8 +13,8 @@
 
 ### Chore & Maintenance
 
-- `[@jest/reporters, @jest/transform, jest-circus, jest-config, jest-runtime, jest-snapshot]` Update `@bcoe/v8-coverage` to v1, `es-module-lexer` to v3, `glob` to v14, `pure-rand` to v8, `synckit` to v0.12 and `write-file-atomic` to v8
-- `[@jest/reporters, @jest/core, jest, jest-cli]` Accept `node-notifier` v11 and v12 as the optional peer dependency
+- `[@jest/reporters, @jest/transform, jest-circus, jest-config, jest-runtime, jest-snapshot]` Update `@bcoe/v8-coverage` to v1, `es-module-lexer` to v3, `glob` to v14, `pure-rand` to v8, `synckit` to v0.12 and `write-file-atomic` to v8 ([#16629](https://github.com/jestjs/jest/pull/16629))
+- `[@jest/reporters, @jest/core, jest, jest-cli]` Accept `node-notifier` v11 and v12 as the optional peer dependency ([#16629](https://github.com/jestjs/jest/pull/16629))
 
 ## 30.5.2
 
